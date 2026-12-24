@@ -34,6 +34,15 @@ not_found_handling = "none"
 # On, as on bryanfawcett-site: without it a Worker that starts failing does so
 # invisibly.
 [observability]
+# Addresses can carry sign-in codes, so records keep none of their query.
+redact_query_string = true
+enabled = true
+
+[observability.traces]
+enabled = true
+head_sampling_rate = 0.1
+
+[observability.issues]
 enabled = true
 
 # GitHub repository integration
